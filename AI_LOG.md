@@ -70,3 +70,5 @@ L'IA a montré de fortes limites sur la gestion des dépendances Gradle et de l'
 
 ### Question 3 : Qu'ai-je appris sur ma posture de développeuse face aux outils d'IA ?
 J'ai compris qu'une proposition de code générée par IA ne doit jamais être considérée comme acquise sans vérification rigoureuse. L'IA a tendance à masquer les limitations en affirmant que tout est opérationnel. La posture d'ingénieur exige de tester chaque brique unitairement, de vérifier la cohérence entre ce qui est documenté et ce qui tourne réellement sur la machine, et de formaliser clairement les limites connues plutôt que de laisser subsister des inexactitudes techniques.
+
+
