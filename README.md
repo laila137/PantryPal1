@@ -84,3 +84,17 @@ L'application applique le modèle **MVVM (Model-View-ViewModel)** :
    ```bash
    ./gradlew installDebug
    ```
+
+   ---
+
+## 5. Limites connues et transparence technique
+
+1. **Scanner de code-barres :** le cadre de scan est présent dans l'interface, mais la lecture réelle des codes-barres n'est pas encore implémentée. La saisie reste manuelle.
+
+2. **API Open Food Facts :** la récupération automatique des informations alimentaires n'est pas encore connectée.
+
+3. **Persistance JSON :** la persistance des données est assurée par un fichier JSON local (`pantry_products.json`) et non par Room.
+
+4. **Rotation de l'écran :** le ViewModel est instancié manuellement dans MainActivity. L'état de l'interface peut être réinitialisé lors d'une rotation.
+
+5. **Rappels d'expiration :** les notifications automatiques avec WorkManager ne sont pas encore implémentées.
